@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Közlekedési Irányítóközpont</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <style>
+      body, html, #root { height: 100%; margin:0; }
+      .app { display:flex; height:100%; }
+      .map { flex:1; }
+      .panel { width:360px; background:#f7f7f7; padding:12px; box-sizing:border-box; overflow:auto; }
+      .bus-row { display:flex; justify-content:space-between; padding:6px; border-bottom:1px solid #eee; }
+      .delayed { color:#b00; font-weight:700; }
+      button { margin-left:8px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
